@@ -1,0 +1,84 @@
+{
+  "slug": "Delta-Roofing",
+  "client": "Delta Roofing",
+  "date": "March 2030",
+  "headline": "Every call answered. Every job shown.",
+  "from": { "name": "Sam Carter", "lines": ["Carter Web Studio", "Springfield area"] },
+  "lede": "You asked what a new website would cost. Here are three ways to do it, each with a guarantee, and what each one fixes.",
+  "saw": [
+    "**Calls after 5 go to voicemail.** Storm calls come in at night.",
+    "**No way to ask for a quote online.** The site lists a phone number only.",
+    "**Your reviews are hidden.** They are strong, and nobody sees them on your site.",
+    "**No photos of finished roofs.**",
+    "**Your name differs** between your listings.",
+    "**The site is hard to read on a phone.**"
+  ],
+  "tiers": [
+    {
+      "name": "Found",
+      "for": "A site that works on a phone and takes quote requests.",
+      "items": [
+        "A new home page, services page and contact page",
+        "A quote request form that reaches you by email",
+        "Your reviews shown on the home page",
+        "Set up so a search for your name finds you",
+        "**Hosting for one year**",
+        "**Up to 2 edits a month** for that year"
+      ],
+      "fixes": "No way to ask for a quote. A site that is hard to read on a phone.",
+      "price": "$900",
+      "unit": "one-time",
+      "terms": "Includes year one. After that, $18 a month keeps hosting and 2 edits."
+    },
+    {
+      "name": "Trusted",
+      "pick": true,
+      "for": "Found, plus the proof a homeowner looks for before calling.",
+      "items": [
+        "Everything in Found",
+        "A gallery of finished roofs, by neighborhood",
+        "One business name and phone number on every listing",
+        "A page for each service area",
+        "A one-page PDF to leave with a homeowner",
+        "**Up to 5 edits a month** for the year"
+      ],
+      "fixes": "Hidden reviews. No photos of your work. A name that changes by listing.",
+      "price": "$1,900",
+      "unit": "one-time",
+      "terms": "Includes year one. After that, $35 a month keeps hosting and 5 edits."
+    },
+    {
+      "name": "Followed Up",
+      "for": "Trusted, plus me working alongside you each month.",
+      "items": [
+        "Everything in Trusted",
+        "An AI assistant that answers after hours and takes details",
+        "A text back to every quote request within minutes",
+        "A review request sent after each finished job",
+        "**Up to 10 edits a month**",
+        "A short monthly report with next steps"
+      ],
+      "fixes": "Calls that go to voicemail. Quote requests that wait until morning.",
+      "price": "$450",
+      "unit": "a month",
+      "terms": "Plus $1,900 one-time setup. Hosting included. Cancel any time after month six."
+    }
+  ],
+  "promises": [
+    { "title": "Guarantee 1: See it before you pay the rest", "text": "A 30% deposit starts the work. You review the finished site before launch. If it isn't right and I can't fix it, the deposit comes back." },
+    { "title": "Guarantee 2: Live in 21 days", "text": "Live within 21 days of your answers and photos. If I miss it, your first two months of hosting are free." },
+    { "title": "Say yes by Friday, March 15", "gold": true, "text": "Found also gets the gallery of finished roofs. Every option gets a set of launch graphics, and I set up your domain." }
+  ],
+  "terms": [
+    "**Payment:** 30% to start, the rest when the site goes live.",
+    "**Your domain:** you buy it so you own it. I connect it.",
+    "**For comparison:** a do-it-yourself site builder costs less, and you build and maintain it yourself.",
+    "Nothing goes public until you approve every word and photo."
+  ],
+  "contact": {
+    "channel": { "label": "Text", "text": "reply to our messages" },
+    "email": "sam@example.com",
+    "phone": "555-010-0100"
+  },
+  "fine": "This is a made-up example. The guarantees cover the site build. An edit is one small change: new text, a photo, a link or a date. Bigger changes, like a new page, we scope together. Results depend on the work we both put in; I don't promise numbers."
+}
